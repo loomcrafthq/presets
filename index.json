@@ -1,0 +1,12 @@
+[
+  { "slug": "saas", "name": "SaaS", "description": "Full-stack SaaS web application with auth, billing, and complete TDD pipeline.", "agents": 7, "skills": 14 },
+  { "slug": "api", "name": "API", "description": "API-only backend service with security, validation, and comprehensive testing.", "agents": 5, "skills": 13 },
+  { "slug": "landing", "name": "Landing", "description": "Marketing landing page with SEO, conversion optimization, and responsive design.", "agents": 4, "skills": 13 },
+  { "slug": "mobile", "name": "Mobile", "description": "Mobile application with React Native, full agent pipeline, and cross-platform testing.", "agents": 7, "skills": 12 },
+  { "slug": "ecommerce", "name": "Ecommerce", "description": "E-commerce application with payments, inventory, and full-stack TDD pipeline.", "agents": 7, "skills": 15 },
+  { "slug": "cli", "name": "CLI", "description": "Command-line tool with robust argument parsing, testing, and security hardening.", "agents": 4, "skills": 12 },
+  { "slug": "extension", "name": "Extension", "description": "Browser extension with content scripts, background workers, and security review.", "agents": 5, "skills": 13 },
+  { "slug": "ai-app", "name": "AI App", "description": "AI-powered application with LLM integration, prompt engineering, and full-stack pipeline.", "agents": 7, "skills": 14 },
+  { "slug": "realtime", "name": "Realtime", "description": "Real-time application with WebSocket/SSE, live data sync, and concurrency testing.", "agents": 7, "skills": 14 },
+  { "slug": "blog", "name": "Blog", "description": "Blog and CMS with content management, SEO optimization, and responsive design.", "agents": 6, "skills": 14 }
+]
